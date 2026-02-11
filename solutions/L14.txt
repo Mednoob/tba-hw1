@@ -1,0 +1,10 @@
+aabbbc
+aabbcb
+aabcbb
+acabbb
+caabbb
+aabbcab
+aabbcbc
+aabcabb
+aabcbbc
+aabcbcb

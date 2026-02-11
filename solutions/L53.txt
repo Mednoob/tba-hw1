@@ -1,0 +1,10 @@
+aabbb
+baabb
+bbaab
+bbbaa
+aaaaaabbbbbbbbbb
+aaaabaabbbbbbbbb
+aaaabbaabbbbbbbb
+aaaabbbaabbbbbbb
+aaaabbbbaabbbbbb
+aaaabbbbbaabbbbb
